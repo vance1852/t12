@@ -3,64 +3,81 @@
     {
       "file": "program1_normal.nc",
       "time": {},
-      "total_cut_length": 0,
-      "tools": [],
+      "total_cut_length": 435.25,
+      "tools": [
+        1
+      ],
       "issue_count": 0,
       "segments": []
     },
     {
       "file": "program2_travel.nc",
       "time": {},
-      "total_cut_length": 0,
-      "tools": [],
-      "issue_count": 0,
+      "total_cut_length": 100.0,
+      "tools": [
+        2
+      ],
+      "issue_count": 3,
       "segments": []
     },
     {
       "file": "program3_arc.nc",
       "time": {},
-      "total_cut_length": 0,
-      "tools": [],
-      "issue_count": 0,
+      "total_cut_length": 78.54,
+      "tools": [
+        3
+      ],
+      "issue_count": 1,
       "segments": []
     },
     {
       "file": "program4_modal.nc",
       "time": {},
-      "total_cut_length": 0,
-      "tools": [],
+      "total_cut_length": 349.58,
+      "tools": [
+        1
+      ],
       "issue_count": 0,
       "segments": []
     },
     {
       "file": "program5_spindle.nc",
       "time": {},
-      "total_cut_length": 0,
-      "tools": [],
-      "issue_count": 0,
+      "total_cut_length": 97.0,
+      "tools": [
+        4
+      ],
+      "issue_count": 1,
       "segments": []
     },
     {
       "file": "program6_no_unit.nc",
       "time": {},
-      "total_cut_length": 0,
-      "tools": [],
+      "total_cut_length": 87.77,
+      "tools": [
+        5
+      ],
       "issue_count": 1,
       "segments": []
     },
     {
       "file": "program7_collision.nc",
       "time": {},
-      "total_cut_length": 0,
-      "tools": [],
-      "issue_count": 0,
+      "total_cut_length": 99.58,
+      "tools": [
+        1,
+        2
+      ],
+      "issue_count": 1,
       "segments": []
     },
     {
       "file": "program8_arc_r.nc",
       "time": {},
-      "total_cut_length": 0,
-      "tools": [],
+      "total_cut_length": 94.25,
+      "tools": [
+        6
+      ],
       "issue_count": 0,
       "segments": []
     }
@@ -117,11 +134,53 @@
   },
   "issues": [
     {
+      "file": "program2_travel.nc",
+      "line_no": 7,
+      "severity": "error",
+      "category": "travel_exceeded",
+      "message": "X=600.00 超出机床行程 [-500, 500]"
+    },
+    {
+      "file": "program2_travel.nc",
+      "line_no": 8,
+      "severity": "error",
+      "category": "travel_exceeded",
+      "message": "X=600.00 超出机床行程 [-500, 500]"
+    },
+    {
+      "file": "program2_travel.nc",
+      "line_no": 9,
+      "severity": "error",
+      "category": "travel_exceeded",
+      "message": "X=600.00 超出机床行程 [-500, 500]"
+    },
+    {
+      "file": "program3_arc.nc",
+      "line_no": 8,
+      "severity": "error",
+      "category": "arc_inconsistent",
+      "message": "圆弧端点不在圆弧上: 起点半径偏差=15.0000 终点半径偏差=15.0000 (容差=0.05)"
+    },
+    {
+      "file": "program5_spindle.nc",
+      "line_no": 7,
+      "severity": "warning",
+      "category": "spindle_exceeded",
+      "message": "主轴转速 15000 超过上限 12000"
+    },
+    {
       "file": "program6_no_unit.nc",
       "line_no": 7,
       "severity": "error",
       "category": "modal_state",
       "message": "未设定单位制(G20/G21)就开始切削运动"
+    },
+    {
+      "file": "program7_collision.nc",
+      "line_no": 10,
+      "severity": "error",
+      "category": "collision_risk",
+      "message": "换刀后未抬至安全高度(Z>50.0)即横移，起点Z=5.0 终点Z=5.0"
     }
   ]
 }

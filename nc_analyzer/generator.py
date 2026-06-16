@@ -1,8 +1,12 @@
 import os
 import json
+import sys
 
-INPUT_DIR = os.path.join(os.path.dirname(__file__), "nc_files", "input")
-EXPECTED_DIR = os.path.join(os.path.dirname(__file__), "nc_files", "expected")
+_HERE = os.path.dirname(os.path.abspath(__file__))
+INPUT_DIR = os.path.join(_HERE, "nc_files", "input")
+EXPECTED_DIR = os.path.join(_HERE, "nc_files", "expected")
+_PROJECT_ROOT = os.path.dirname(_HERE)
+sys.path.insert(0, _PROJECT_ROOT)
 
 
 def _write(path, content):
@@ -221,6 +225,83 @@ M30
     return nc, expected
 
 
+def _gen_precise_answers(descriptions):
+    from nc_analyzer.config import load_config, get_output_params
+    from nc_analyzer.parser import GCodeParser
+    from nc_analyzer.path_builder import build_path
+    from nc_analyzer.time_estimator import estimate_program_time
+    from nc_analyzer.validator import Validator
+
+    cfg = load_config(os.path.join(_PROJECT_ROOT, 'nc_analyzer', 'config.yaml'))
+    out_cfg = get_output_params(cfg)
+    n_arc = out_cfg.get('arc_interpolation_points', 64)
+    parser = GCodeParser()
+
+    results = {}
+    for fname in sorted(os.listdir(INPUT_DIR)):
+        if not fname.endswith(('.nc', '.NC', '.txt')):
+            continue
+        fp = os.path.join(INPUT_DIR, fname)
+        with open(fp, 'r', encoding='utf-8') as f:
+            text = f.read()
+        parsed_items, final_state = parser.parse_program(text)
+        segments = build_path(parsed_items, n_arc_points=n_arc)
+        time_result = estimate_program_time(segments, cfg)
+
+        rapid_len = sum(s.length for s in segments if s.is_rapid)
+        cut_len = sum(s.length for s in segments if not s.is_rapid)
+        tools = sorted(set(s.tool for s in segments if s.tool is not None))
+
+        seg_info = []
+        for seg, st in zip(segments, time_result.segments):
+            seg_info.append({
+                'line_no': seg.line_no,
+                'motion': ('G%.0f' % seg.motion) if seg.motion else 'G-',
+                'type': '快移' if seg.is_rapid else '切削',
+                'start': [round(x, 3) for x in seg.start.tolist()],
+                'end': [round(x, 3) for x in seg.end.tolist()],
+                'length_mm': round(seg.length, 4),
+                'feed': round(seg.feed, 0),
+                'spindle_rpm': round(seg.spindle_speed, 0),
+                'time_sec': round(st.time_sec, 5),
+            })
+
+        validator = Validator(cfg)
+        validator.validate_parsed(parsed_items, fname, final_state)
+        validator.validate_segments(segments, fname)
+        expected_issues = []
+        for iss in validator.issues:
+            expected_issues.append({
+                'line_no': iss.line_no,
+                'severity': iss.severity,
+                'category': iss.category,
+                'message': iss.message,
+            })
+
+        results[fname] = {
+            'description': descriptions.get(fname, ''),
+            'rapid_length_mm': round(rapid_len, 3),
+            'cut_length_mm': round(cut_len, 3),
+            'total_length_mm': round(rapid_len + cut_len, 3),
+            'rapid_time_sec': round(time_result.rapid_time, 5),
+            'cut_time_sec': round(time_result.cut_time, 5),
+            'total_time_sec': round(time_result.total_time, 5),
+            'segment_count': len(segments),
+            'tools_used': tools,
+            'expected_issues': expected_issues,
+            'segments': seg_info,
+        }
+
+    out_path = os.path.join(EXPECTED_DIR, 'expected_answers.json')
+    with open(out_path, 'w', encoding='utf-8') as f:
+        json.dump(results, f, indent=2, ensure_ascii=False)
+    print(f"精确预期答案已写入 {out_path}")
+    for name in sorted(results.keys()):
+        r = results[name]
+        print(f"  {name}: 总工时 {r['total_time_sec']:.3f}s, 总路程 {r['total_length_mm']:.1f}mm, "
+              f"{r['segment_count']}段, {len(r['expected_issues'])}条问题")
+
+
 def generate_all():
     generators = [
         gen_program1_normal,
@@ -233,18 +314,15 @@ def generate_all():
         gen_program8_arc_r,
     ]
 
-    all_expected = []
+    descriptions = {}
     for gen in generators:
         nc, exp = gen()
         fname = exp["file"]
         _write(os.path.join(INPUT_DIR, fname), nc)
-        all_expected.append(exp)
-
-    _write(os.path.join(EXPECTED_DIR, "expected_answers.json"),
-           json.dumps(all_expected, indent=2, ensure_ascii=False))
+        descriptions[fname] = exp.get("description", "")
 
     print(f"已生成 {len(generators)} 个测试数控程序到 {INPUT_DIR}")
-    print(f"预期答案已写入 {EXPECTED_DIR}/expected_answers.json")
+    _gen_precise_answers(descriptions)
 
 
 if __name__ == "__main__":

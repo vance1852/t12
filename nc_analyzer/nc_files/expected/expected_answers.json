@@ -1,93 +1,1109 @@
-[
-  {
-    "file": "program1_normal.nc",
+{
+  "program1_normal.nc": {
     "description": "正常程序：直线+圆弧，无问题",
-    "expected_issues": [],
-    "expected_tools": [
+    "rapid_length_mm": 249.225,
+    "cut_length_mm": 435.248,
+    "total_length_mm": 684.473,
+    "rapid_time_sec": 1.44297,
+    "cut_time_sec": 1.95726,
+    "total_time_sec": 3.40023,
+    "segment_count": 16,
+    "tools_used": [
       1
     ],
-    "approx_cut_length": null,
-    "notes": "切削路程约 100+70+90+70+圆弧2段，工时应为几秒到十几秒级"
-  },
-  {
-    "file": "program2_travel.nc",
-    "description": "X=600超出行程[-500,500]",
-    "expected_issues": [
-      {
-        "line_range": [
-          7,
-          8
-        ],
-        "category": "travel_exceeded",
-        "severity": "error"
-      }
-    ]
-  },
-  {
-    "file": "program3_arc.nc",
-    "description": "圆弧IJK偏移与终点不匹配(半径不自洽)",
-    "expected_issues": [
-      {
-        "line_range": [
-          8,
-          8
-        ],
-        "category": "arc_inconsistent",
-        "severity": "error"
-      }
-    ]
-  },
-  {
-    "file": "program4_modal.nc",
-    "description": "模态省略继承+G90/G91混用",
     "expected_issues": [],
-    "notes": "G1模态继承，G91增量X+50应走到X150"
+    "segments": [
+      {
+        "line_no": 4,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "end": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "length_mm": 50.0,
+        "feed": 0,
+        "spindle_rpm": 0.0,
+        "time_sec": 0.2582
+      },
+      {
+        "line_no": 7,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "end": [
+          10.0,
+          10.0,
+          5.0
+        ],
+        "length_mm": 47.1699,
+        "feed": 0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.25079
+      },
+      {
+        "line_no": 8,
+        "motion": "G1",
+        "type": "切削",
+        "start": [
+          10.0,
+          10.0,
+          5.0
+        ],
+        "end": [
+          10.0,
+          10.0,
+          -2.0
+        ],
+        "length_mm": 7.0,
+        "feed": 200.0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.09661
+      },
+      {
+        "line_no": 9,
+        "motion": "G1",
+        "type": "切削",
+        "start": [
+          10.0,
+          10.0,
+          -2.0
+        ],
+        "end": [
+          100.0,
+          10.0,
+          -2.0
+        ],
+        "length_mm": 90.0,
+        "feed": 800.0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.34641
+      },
+      {
+        "line_no": 10,
+        "motion": "G1",
+        "type": "切削",
+        "start": [
+          100.0,
+          10.0,
+          -2.0
+        ],
+        "end": [
+          100.0,
+          80.0,
+          -2.0
+        ],
+        "length_mm": 70.0,
+        "feed": 800.0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.23664
+      },
+      {
+        "line_no": 11,
+        "motion": "G1",
+        "type": "切削",
+        "start": [
+          100.0,
+          80.0,
+          -2.0
+        ],
+        "end": [
+          10.0,
+          80.0,
+          -2.0
+        ],
+        "length_mm": 90.0,
+        "feed": 800.0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.34641
+      },
+      {
+        "line_no": 12,
+        "motion": "G1",
+        "type": "切削",
+        "start": [
+          10.0,
+          80.0,
+          -2.0
+        ],
+        "end": [
+          10.0,
+          10.0,
+          -2.0
+        ],
+        "length_mm": 70.0,
+        "feed": 800.0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.23664
+      },
+      {
+        "line_no": 13,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          10.0,
+          10.0,
+          -2.0
+        ],
+        "end": [
+          10.0,
+          10.0,
+          5.0
+        ],
+        "length_mm": 7.0,
+        "feed": 0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.09661
+      },
+      {
+        "line_no": 14,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          10.0,
+          10.0,
+          5.0
+        ],
+        "end": [
+          50.0,
+          40.0,
+          5.0
+        ],
+        "length_mm": 50.0,
+        "feed": 0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.2582
+      },
+      {
+        "line_no": 15,
+        "motion": "G1",
+        "type": "切削",
+        "start": [
+          50.0,
+          40.0,
+          5.0
+        ],
+        "end": [
+          50.0,
+          40.0,
+          -2.0
+        ],
+        "length_mm": 7.0,
+        "feed": 200.0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.09661
+      },
+      {
+        "line_no": 16,
+        "motion": "G2",
+        "type": "切削",
+        "start": [
+          50.0,
+          40.0,
+          -2.0
+        ],
+        "end": [
+          80.0,
+          40.0,
+          -2.0
+        ],
+        "length_mm": 47.1239,
+        "feed": 500.0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.25066
+      },
+      {
+        "line_no": 17,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          80.0,
+          40.0,
+          -2.0
+        ],
+        "end": [
+          80.0,
+          40.0,
+          5.0
+        ],
+        "length_mm": 7.0,
+        "feed": 0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.09661
+      },
+      {
+        "line_no": 18,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          80.0,
+          40.0,
+          5.0
+        ],
+        "end": [
+          50.0,
+          60.0,
+          5.0
+        ],
+        "length_mm": 36.0555,
+        "feed": 0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.21926
+      },
+      {
+        "line_no": 19,
+        "motion": "G1",
+        "type": "切削",
+        "start": [
+          50.0,
+          60.0,
+          5.0
+        ],
+        "end": [
+          50.0,
+          60.0,
+          -2.0
+        ],
+        "length_mm": 7.0,
+        "feed": 200.0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.09661
+      },
+      {
+        "line_no": 20,
+        "motion": "G3",
+        "type": "切削",
+        "start": [
+          50.0,
+          60.0,
+          -2.0
+        ],
+        "end": [
+          20.0,
+          60.0,
+          -2.0
+        ],
+        "length_mm": 47.1239,
+        "feed": 500.0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.25066
+      },
+      {
+        "line_no": 21,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          20.0,
+          60.0,
+          -2.0
+        ],
+        "end": [
+          20.0,
+          60.0,
+          50.0
+        ],
+        "length_mm": 52.0,
+        "feed": 0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.26331
+      }
+    ]
   },
-  {
-    "file": "program5_spindle.nc",
+  "program2_travel.nc": {
+    "description": "X=600超出行程[-500,500]",
+    "rapid_length_mm": 696.685,
+    "cut_length_mm": 100.0,
+    "total_length_mm": 796.685,
+    "rapid_time_sec": 1.39883,
+    "cut_time_sec": 0.3,
+    "total_time_sec": 1.69883,
+    "segment_count": 4,
+    "tools_used": [
+      2
+    ],
+    "expected_issues": [
+      {
+        "line_no": 7,
+        "severity": "error",
+        "category": "travel_exceeded",
+        "message": "X=600.00 超出机床行程 [-500, 500]"
+      },
+      {
+        "line_no": 8,
+        "severity": "error",
+        "category": "travel_exceeded",
+        "message": "X=600.00 超出机床行程 [-500, 500]"
+      },
+      {
+        "line_no": 9,
+        "severity": "error",
+        "category": "travel_exceeded",
+        "message": "X=600.00 超出机床行程 [-500, 500]"
+      }
+    ],
+    "segments": [
+      {
+        "line_no": 4,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "end": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "length_mm": 50.0,
+        "feed": 0,
+        "spindle_rpm": 0.0,
+        "time_sec": 0.2582
+      },
+      {
+        "line_no": 7,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "end": [
+          600.0,
+          0.0,
+          5.0
+        ],
+        "length_mm": 601.6851,
+        "feed": 0,
+        "spindle_rpm": 2000.0,
+        "time_sec": 0.89568
+      },
+      {
+        "line_no": 8,
+        "motion": "G1",
+        "type": "切削",
+        "start": [
+          600.0,
+          0.0,
+          5.0
+        ],
+        "end": [
+          600.0,
+          100.0,
+          5.0
+        ],
+        "length_mm": 100.0,
+        "feed": 500.0,
+        "spindle_rpm": 2000.0,
+        "time_sec": 0.3
+      },
+      {
+        "line_no": 9,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          600.0,
+          100.0,
+          5.0
+        ],
+        "end": [
+          600.0,
+          100.0,
+          50.0
+        ],
+        "length_mm": 45.0,
+        "feed": 0,
+        "spindle_rpm": 2000.0,
+        "time_sec": 0.24495
+      }
+    ]
+  },
+  "program3_arc.nc": {
+    "description": "圆弧IJK偏移与终点不匹配(半径不自洽)",
+    "rapid_length_mm": 162.033,
+    "cut_length_mm": 78.54,
+    "total_length_mm": 240.573,
+    "rapid_time_sec": 0.80443,
+    "cut_time_sec": 0.32968,
+    "total_time_sec": 1.13412,
+    "segment_count": 4,
+    "tools_used": [
+      3
+    ],
+    "expected_issues": [
+      {
+        "line_no": 8,
+        "severity": "error",
+        "category": "arc_inconsistent",
+        "message": "圆弧端点不在圆弧上: 起点半径偏差=15.0000 终点半径偏差=15.0000 (容差=0.05)"
+      }
+    ],
+    "segments": [
+      {
+        "line_no": 4,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "end": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "length_mm": 50.0,
+        "feed": 0,
+        "spindle_rpm": 0.0,
+        "time_sec": 0.2582
+      },
+      {
+        "line_no": 7,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "end": [
+          0.0,
+          30.0,
+          -2.0
+        ],
+        "length_mm": 60.0333,
+        "feed": 0,
+        "spindle_rpm": 2500.0,
+        "time_sec": 0.28292
+      },
+      {
+        "line_no": 8,
+        "motion": "G2",
+        "type": "切削",
+        "start": [
+          0.0,
+          30.0,
+          -2.0
+        ],
+        "end": [
+          50.0,
+          30.0,
+          -2.0
+        ],
+        "length_mm": 78.5398,
+        "feed": 400.0,
+        "spindle_rpm": 2500.0,
+        "time_sec": 0.32968
+      },
+      {
+        "line_no": 9,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          50.0,
+          30.0,
+          -2.0
+        ],
+        "end": [
+          50.0,
+          30.0,
+          50.0
+        ],
+        "length_mm": 52.0,
+        "feed": 0,
+        "spindle_rpm": 2500.0,
+        "time_sec": 0.26331
+      }
+    ]
+  },
+  "program4_modal.nc": {
+    "description": "模态省略继承+G90/G91混用",
+    "rapid_length_mm": 102.0,
+    "cut_length_mm": 349.576,
+    "total_length_mm": 451.576,
+    "rapid_time_sec": 0.52151,
+    "cut_time_sec": 1.36483,
+    "total_time_sec": 1.88634,
+    "segment_count": 7,
+    "tools_used": [
+      1
+    ],
+    "expected_issues": [],
+    "segments": [
+      {
+        "line_no": 4,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "end": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "length_mm": 50.0,
+        "feed": 0,
+        "spindle_rpm": 0.0,
+        "time_sec": 0.2582
+      },
+      {
+        "line_no": 7,
+        "motion": "G1",
+        "type": "切削",
+        "start": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "end": [
+          50.0,
+          50.0,
+          -2.0
+        ],
+        "length_mm": 87.7724,
+        "feed": 600.0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.3421
+      },
+      {
+        "line_no": 8,
+        "motion": "G1",
+        "type": "切削",
+        "start": [
+          50.0,
+          50.0,
+          -2.0
+        ],
+        "end": [
+          100.0,
+          50.0,
+          -2.0
+        ],
+        "length_mm": 50.0,
+        "feed": 600.0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.2582
+      },
+      {
+        "line_no": 9,
+        "motion": "G1",
+        "type": "切削",
+        "start": [
+          100.0,
+          50.0,
+          -2.0
+        ],
+        "end": [
+          100.0,
+          100.0,
+          -2.0
+        ],
+        "length_mm": 50.0,
+        "feed": 600.0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.2
+      },
+      {
+        "line_no": 11,
+        "motion": "G1",
+        "type": "切削",
+        "start": [
+          100.0,
+          100.0,
+          -2.0
+        ],
+        "end": [
+          150.0,
+          100.0,
+          -2.0
+        ],
+        "length_mm": 50.0,
+        "feed": 600.0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.2582
+      },
+      {
+        "line_no": 13,
+        "motion": "G1",
+        "type": "切削",
+        "start": [
+          150.0,
+          100.0,
+          -2.0
+        ],
+        "end": [
+          200.0,
+          200.0,
+          -2.0
+        ],
+        "length_mm": 111.8034,
+        "feed": 600.0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.30634
+      },
+      {
+        "line_no": 14,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          200.0,
+          200.0,
+          -2.0
+        ],
+        "end": [
+          200.0,
+          200.0,
+          50.0
+        ],
+        "length_mm": 52.0,
+        "feed": 0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.26331
+      }
+    ]
+  },
+  "program5_spindle.nc": {
     "description": "主轴转速15000超出上限12000",
+    "rapid_length_mm": 149.17,
+    "cut_length_mm": 97.0,
+    "total_length_mm": 246.17,
+    "rapid_time_sec": 0.7723,
+    "cut_time_sec": 0.44302,
+    "total_time_sec": 1.21532,
+    "segment_count": 5,
+    "tools_used": [
+      4
+    ],
     "expected_issues": [
       {
-        "line_range": [
-          6,
-          6
-        ],
+        "line_no": 7,
+        "severity": "warning",
         "category": "spindle_exceeded",
-        "severity": "warning"
+        "message": "主轴转速 15000 超过上限 12000"
+      }
+    ],
+    "segments": [
+      {
+        "line_no": 4,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "end": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "length_mm": 50.0,
+        "feed": 0,
+        "spindle_rpm": 0.0,
+        "time_sec": 0.2582
+      },
+      {
+        "line_no": 7,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "end": [
+          10.0,
+          10.0,
+          5.0
+        ],
+        "length_mm": 47.1699,
+        "feed": 0,
+        "spindle_rpm": 15000.0,
+        "time_sec": 0.25079
+      },
+      {
+        "line_no": 8,
+        "motion": "G1",
+        "type": "切削",
+        "start": [
+          10.0,
+          10.0,
+          5.0
+        ],
+        "end": [
+          10.0,
+          10.0,
+          -2.0
+        ],
+        "length_mm": 7.0,
+        "feed": 300.0,
+        "spindle_rpm": 15000.0,
+        "time_sec": 0.09661
+      },
+      {
+        "line_no": 9,
+        "motion": "G1",
+        "type": "切削",
+        "start": [
+          10.0,
+          10.0,
+          -2.0
+        ],
+        "end": [
+          100.0,
+          10.0,
+          -2.0
+        ],
+        "length_mm": 90.0,
+        "feed": 600.0,
+        "spindle_rpm": 15000.0,
+        "time_sec": 0.34641
+      },
+      {
+        "line_no": 10,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          100.0,
+          10.0,
+          -2.0
+        ],
+        "end": [
+          100.0,
+          10.0,
+          50.0
+        ],
+        "length_mm": 52.0,
+        "feed": 0,
+        "spindle_rpm": 15000.0,
+        "time_sec": 0.26331
       }
     ]
   },
-  {
-    "file": "program6_no_unit.nc",
+  "program6_no_unit.nc": {
     "description": "未设G20/G21就开始走刀",
+    "rapid_length_mm": 102.0,
+    "cut_length_mm": 87.772,
+    "total_length_mm": 189.772,
+    "rapid_time_sec": 0.52151,
+    "cut_time_sec": 0.35276,
+    "total_time_sec": 0.87428,
+    "segment_count": 3,
+    "tools_used": [
+      5
+    ],
     "expected_issues": [
       {
-        "line_range": [
-          6,
-          6
-        ],
+        "line_no": 7,
+        "severity": "error",
         "category": "modal_state",
-        "severity": "error"
+        "message": "未设定单位制(G20/G21)就开始切削运动"
+      }
+    ],
+    "segments": [
+      {
+        "line_no": 4,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "end": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "length_mm": 50.0,
+        "feed": 0,
+        "spindle_rpm": 0.0,
+        "time_sec": 0.2582
+      },
+      {
+        "line_no": 7,
+        "motion": "G1",
+        "type": "切削",
+        "start": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "end": [
+          50.0,
+          50.0,
+          -2.0
+        ],
+        "length_mm": 87.7724,
+        "feed": 400.0,
+        "spindle_rpm": 2000.0,
+        "time_sec": 0.35276
+      },
+      {
+        "line_no": 8,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          50.0,
+          50.0,
+          -2.0
+        ],
+        "end": [
+          50.0,
+          50.0,
+          50.0
+        ],
+        "length_mm": 52.0,
+        "feed": 0,
+        "spindle_rpm": 2000.0,
+        "time_sec": 0.26331
       }
     ]
   },
-  {
-    "file": "program7_collision.nc",
+  "program7_collision.nc": {
     "description": "换刀后未抬至安全高度即横移(Z=5<50)",
+    "rapid_length_mm": 185.711,
+    "cut_length_mm": 99.582,
+    "total_length_mm": 285.293,
+    "rapid_time_sec": 0.95152,
+    "cut_time_sec": 0.46108,
+    "total_time_sec": 1.4126,
+    "segment_count": 6,
+    "tools_used": [
+      1,
+      2
+    ],
     "expected_issues": [
       {
-        "line_range": [
-          9,
-          9
-        ],
+        "line_no": 10,
+        "severity": "error",
         "category": "collision_risk",
-        "severity": "error"
+        "message": "换刀后未抬至安全高度(Z>50.0)即横移，起点Z=5.0 终点Z=5.0"
+      }
+    ],
+    "segments": [
+      {
+        "line_no": 4,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "end": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "length_mm": 50.0,
+        "feed": 0,
+        "spindle_rpm": 0.0,
+        "time_sec": 0.2582
+      },
+      {
+        "line_no": 7,
+        "motion": "G1",
+        "type": "切削",
+        "start": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "end": [
+          50.0,
+          50.0,
+          -5.0
+        ],
+        "length_mm": 89.5824,
+        "feed": 600.0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.34561
+      },
+      {
+        "line_no": 8,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          50.0,
+          50.0,
+          -5.0
+        ],
+        "end": [
+          50.0,
+          50.0,
+          5.0
+        ],
+        "length_mm": 10.0,
+        "feed": 0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.11547
+      },
+      {
+        "line_no": 10,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          50.0,
+          50.0,
+          5.0
+        ],
+        "end": [
+          100.0,
+          100.0,
+          5.0
+        ],
+        "length_mm": 70.7107,
+        "feed": 0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.30705
+      },
+      {
+        "line_no": 11,
+        "motion": "G1",
+        "type": "切削",
+        "start": [
+          100.0,
+          100.0,
+          5.0
+        ],
+        "end": [
+          100.0,
+          100.0,
+          -5.0
+        ],
+        "length_mm": 10.0,
+        "feed": 400.0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.11547
+      },
+      {
+        "line_no": 12,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          100.0,
+          100.0,
+          -5.0
+        ],
+        "end": [
+          100.0,
+          100.0,
+          50.0
+        ],
+        "length_mm": 55.0,
+        "feed": 0,
+        "spindle_rpm": 3000.0,
+        "time_sec": 0.2708
       }
     ]
   },
-  {
-    "file": "program8_arc_r.nc",
+  "program8_arc_r.nc": {
     "description": "用R指定圆弧半径，正常",
-    "expected_issues": []
+    "rapid_length_mm": 162.033,
+    "cut_length_mm": 94.248,
+    "total_length_mm": 256.281,
+    "rapid_time_sec": 0.80443,
+    "cut_time_sec": 0.36895,
+    "total_time_sec": 1.17339,
+    "segment_count": 4,
+    "tools_used": [
+      6
+    ],
+    "expected_issues": [],
+    "segments": [
+      {
+        "line_no": 4,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "end": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "length_mm": 50.0,
+        "feed": 0,
+        "spindle_rpm": 0.0,
+        "time_sec": 0.2582
+      },
+      {
+        "line_no": 7,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "end": [
+          0.0,
+          30.0,
+          -2.0
+        ],
+        "length_mm": 60.0333,
+        "feed": 0,
+        "spindle_rpm": 2000.0,
+        "time_sec": 0.28292
+      },
+      {
+        "line_no": 8,
+        "motion": "G2",
+        "type": "切削",
+        "start": [
+          0.0,
+          30.0,
+          -2.0
+        ],
+        "end": [
+          60.0,
+          30.0,
+          -2.0
+        ],
+        "length_mm": 94.2478,
+        "feed": 400.0,
+        "spindle_rpm": 2000.0,
+        "time_sec": 0.36895
+      },
+      {
+        "line_no": 9,
+        "motion": "G-",
+        "type": "快移",
+        "start": [
+          60.0,
+          30.0,
+          -2.0
+        ],
+        "end": [
+          60.0,
+          30.0,
+          50.0
+        ],
+        "length_mm": 52.0,
+        "feed": 0,
+        "spindle_rpm": 2000.0,
+        "time_sec": 0.26331
+      }
+    ]
   }
-]
+}

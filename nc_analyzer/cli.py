@@ -2,6 +2,7 @@ import argparse
 import os
 import sys
 import glob as glob_mod
+import io
 
 from .config import load_config, get_output_params
 from .parser import GCodeParser
@@ -15,6 +16,44 @@ from .reporter import (
 )
 
 
+def _fix_encoding():
+    if sys.stdout and hasattr(sys.stdout, "encoding"):
+        enc = sys.stdout.encoding or ""
+        if enc.lower() not in ("utf-8", "utf8"):
+            try:
+                sys.stdout = io.TextIOWrapper(
+                    sys.stdout.buffer, encoding="utf-8", errors="replace",
+                    line_buffering=True if hasattr(sys.stdout, "line_buffering") else False
+                )
+            except Exception:
+                pass
+    if sys.stderr and hasattr(sys.stderr, "encoding"):
+        enc = sys.stderr.encoding or ""
+        if enc.lower() not in ("utf-8", "utf8"):
+            try:
+                sys.stderr = io.TextIOWrapper(
+                    sys.stderr.buffer, encoding="utf-8", errors="replace"
+                )
+            except Exception:
+                pass
+
+
+def _can_print_unicode():
+    if sys.stdout and hasattr(sys.stdout, "encoding"):
+        enc = (sys.stdout.encoding or "").lower()
+        return "utf" in enc
+    return False
+
+
+def _safe_print(text="", end="\n"):
+    if _can_print_unicode():
+        print(text, end=end)
+    else:
+        text = (text or "").replace("⚠", "[WARN]").replace("✓", "[OK]").replace("✗", "[FAIL]")
+        sys.stdout.write(str(text) + end)
+        sys.stdout.flush()
+
+
 def process_file(filepath, cfg, parser, validator, wear_tracker, quick=False):
     with open(filepath, "r", encoding="utf-8", errors="replace") as f:
         text = f.read()
@@ -23,21 +62,6 @@ def process_file(filepath, cfg, parser, validator, wear_tracker, quick=False):
 
     before = len(validator.issues)
     validator.validate_parsed(parsed_items, os.path.basename(filepath), final_state)
-
-    if quick:
-        file_issues = validator.issues[before:]
-        for iss in file_issues:
-            if not iss.file_name:
-                iss.file_name = os.path.basename(filepath)
-        return {
-            "file": filepath,
-            "time_result": None,
-            "segments": [],
-            "seg_times": [],
-            "total_cut_length": 0,
-            "tools": [],
-            "issue_count": len(file_issues),
-        }
 
     out_cfg = get_output_params(cfg)
     n_arc = out_cfg.get("arc_interpolation_points", 64)
@@ -48,6 +72,19 @@ def process_file(filepath, cfg, parser, validator, wear_tracker, quick=False):
     for iss in file_issues:
         if not iss.file_name:
             iss.file_name = os.path.basename(filepath)
+
+    if quick:
+        total_cut_length = sum(s.length for s in segments if not s.is_rapid)
+        tools = sorted(set(s.tool for s in segments if s.tool is not None))
+        return {
+            "file": filepath,
+            "time_result": None,
+            "segments": [],
+            "seg_times": [],
+            "total_cut_length": round(total_cut_length, 2),
+            "tools": tools,
+            "issue_count": len(file_issues),
+        }
 
     time_result = estimate_program_time(segments, cfg)
 
@@ -69,6 +106,8 @@ def process_file(filepath, cfg, parser, validator, wear_tracker, quick=False):
 
 
 def main():
+    _fix_encoding()
+
     ap = argparse.ArgumentParser(description="数控程序批量分析工具")
     ap.add_argument("input_dir", help="包含 .nc 文件的输入目录")
     ap.add_argument("-o", "--output", default=None, help="输出目录 (默认: ./output)")

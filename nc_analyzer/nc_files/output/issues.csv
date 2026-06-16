@@ -1,2 +1,8 @@
 ﻿文件,行号,严重度,类别,描述
+program2_travel.nc,7,error,travel_exceeded,"X=600.00 超出机床行程 [-500, 500]"
+program2_travel.nc,8,error,travel_exceeded,"X=600.00 超出机床行程 [-500, 500]"
+program2_travel.nc,9,error,travel_exceeded,"X=600.00 超出机床行程 [-500, 500]"
+program3_arc.nc,8,error,arc_inconsistent,圆弧端点不在圆弧上: 起点半径偏差=15.0000 终点半径偏差=15.0000 (容差=0.05)
+program5_spindle.nc,7,warning,spindle_exceeded,主轴转速 15000 超过上限 12000
 program6_no_unit.nc,7,error,modal_state,未设定单位制(G20/G21)就开始切削运动
+program7_collision.nc,10,error,collision_risk,换刀后未抬至安全高度(Z>50.0)即横移，起点Z=5.0 终点Z=5.0

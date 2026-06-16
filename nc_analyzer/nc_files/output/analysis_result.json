@@ -1,0 +1,127 @@
+{
+  "programs": [
+    {
+      "file": "program1_normal.nc",
+      "time": {},
+      "total_cut_length": 0,
+      "tools": [],
+      "issue_count": 0,
+      "segments": []
+    },
+    {
+      "file": "program2_travel.nc",
+      "time": {},
+      "total_cut_length": 0,
+      "tools": [],
+      "issue_count": 0,
+      "segments": []
+    },
+    {
+      "file": "program3_arc.nc",
+      "time": {},
+      "total_cut_length": 0,
+      "tools": [],
+      "issue_count": 0,
+      "segments": []
+    },
+    {
+      "file": "program4_modal.nc",
+      "time": {},
+      "total_cut_length": 0,
+      "tools": [],
+      "issue_count": 0,
+      "segments": []
+    },
+    {
+      "file": "program5_spindle.nc",
+      "time": {},
+      "total_cut_length": 0,
+      "tools": [],
+      "issue_count": 0,
+      "segments": []
+    },
+    {
+      "file": "program6_no_unit.nc",
+      "time": {},
+      "total_cut_length": 0,
+      "tools": [],
+      "issue_count": 1,
+      "segments": []
+    },
+    {
+      "file": "program7_collision.nc",
+      "time": {},
+      "total_cut_length": 0,
+      "tools": [],
+      "issue_count": 0,
+      "segments": []
+    },
+    {
+      "file": "program8_arc_r.nc",
+      "time": {},
+      "total_cut_length": 0,
+      "tools": [],
+      "issue_count": 0,
+      "segments": []
+    }
+  ],
+  "tools": {
+    "T1": {
+      "total_cut_length": 874.4059758484947,
+      "total_cut_time": 3.667698506971121,
+      "cumulative_wear": 0.3503939692183161,
+      "remaining_life": 1.0,
+      "avg_speed": 0.0,
+      "avg_feed": 0.0
+    },
+    "T2": {
+      "total_cut_length": 110.0,
+      "total_cut_time": 0.4154700538379252,
+      "cumulative_wear": 0.032556408491208555,
+      "remaining_life": 1.0,
+      "avg_speed": 0.0,
+      "avg_feed": 0.0
+    },
+    "T3": {
+      "total_cut_length": 78.53981633974483,
+      "total_cut_time": 0.3296828741826954,
+      "cumulative_wear": 0.020912566991897998,
+      "remaining_life": 1.0,
+      "avg_speed": 0.0,
+      "avg_feed": 0.0
+    },
+    "T4": {
+      "total_cut_length": 97.0,
+      "total_cut_time": 0.44301933982170505,
+      "cumulative_wear": 0.05318638002727511,
+      "remaining_life": 1.0,
+      "avg_speed": 0.0,
+      "avg_feed": 0.0
+    },
+    "T5": {
+      "total_cut_length": 87.77243302996676,
+      "total_cut_time": 0.35276441590825025,
+      "cumulative_wear": 0.022102840903650993,
+      "remaining_life": 1.0,
+      "avg_speed": 0.0,
+      "avg_feed": 0.0
+    },
+    "T6": {
+      "total_cut_length": 94.24777960769379,
+      "total_cut_time": 0.3689527823525678,
+      "cumulative_wear": 0.023733461706365176,
+      "remaining_life": 1.0,
+      "avg_speed": 0.0,
+      "avg_feed": 0.0
+    }
+  },
+  "issues": [
+    {
+      "file": "program6_no_unit.nc",
+      "line_no": 7,
+      "severity": "error",
+      "category": "modal_state",
+      "message": "未设定单位制(G20/G21)就开始切削运动"
+    }
+  ]
+}

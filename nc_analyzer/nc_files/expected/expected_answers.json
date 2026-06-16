@@ -1,0 +1,93 @@
+[
+  {
+    "file": "program1_normal.nc",
+    "description": "正常程序：直线+圆弧，无问题",
+    "expected_issues": [],
+    "expected_tools": [
+      1
+    ],
+    "approx_cut_length": null,
+    "notes": "切削路程约 100+70+90+70+圆弧2段，工时应为几秒到十几秒级"
+  },
+  {
+    "file": "program2_travel.nc",
+    "description": "X=600超出行程[-500,500]",
+    "expected_issues": [
+      {
+        "line_range": [
+          7,
+          8
+        ],
+        "category": "travel_exceeded",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "program3_arc.nc",
+    "description": "圆弧IJK偏移与终点不匹配(半径不自洽)",
+    "expected_issues": [
+      {
+        "line_range": [
+          8,
+          8
+        ],
+        "category": "arc_inconsistent",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "program4_modal.nc",
+    "description": "模态省略继承+G90/G91混用",
+    "expected_issues": [],
+    "notes": "G1模态继承，G91增量X+50应走到X150"
+  },
+  {
+    "file": "program5_spindle.nc",
+    "description": "主轴转速15000超出上限12000",
+    "expected_issues": [
+      {
+        "line_range": [
+          6,
+          6
+        ],
+        "category": "spindle_exceeded",
+        "severity": "warning"
+      }
+    ]
+  },
+  {
+    "file": "program6_no_unit.nc",
+    "description": "未设G20/G21就开始走刀",
+    "expected_issues": [
+      {
+        "line_range": [
+          6,
+          6
+        ],
+        "category": "modal_state",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "program7_collision.nc",
+    "description": "换刀后未抬至安全高度即横移(Z=5<50)",
+    "expected_issues": [
+      {
+        "line_range": [
+          9,
+          9
+        ],
+        "category": "collision_risk",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "program8_arc_r.nc",
+    "description": "用R指定圆弧半径，正常",
+    "expected_issues": []
+  }
+]

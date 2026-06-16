@@ -1,0 +1,1157 @@
+{
+  "programs": [
+    {
+      "file": "program1_normal.nc",
+      "time": {
+        "total": 3.4002313270154954,
+        "rapid": 1.4429714314899864,
+        "cut": 1.957259895525509
+      },
+      "total_cut_length": 435.2477796076938,
+      "tools": [
+        1
+      ],
+      "issue_count": 0,
+      "segments": [
+        {
+          "line_no": 4,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "end": [
+            0.0,
+            0.0,
+            50.0
+          ],
+          "length": 50.0,
+          "feed": 0,
+          "spindle_speed": 0.0,
+          "time_sec": 0.2581988897471611
+        },
+        {
+          "line_no": 7,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            0.0,
+            0.0,
+            50.0
+          ],
+          "end": [
+            10.0,
+            10.0,
+            5.0
+          ],
+          "length": 47.16990566028302,
+          "feed": 0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.2507851820723147
+        },
+        {
+          "line_no": 8,
+          "motion": 1,
+          "is_rapid": false,
+          "start": [
+            10.0,
+            10.0,
+            5.0
+          ],
+          "end": [
+            10.0,
+            10.0,
+            -2.0
+          ],
+          "length": 7.0,
+          "feed": 200.0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.0966091783079296
+        },
+        {
+          "line_no": 9,
+          "motion": 1,
+          "is_rapid": false,
+          "start": [
+            10.0,
+            10.0,
+            -2.0
+          ],
+          "end": [
+            100.0,
+            10.0,
+            -2.0
+          ],
+          "length": 90.0,
+          "feed": 800.0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.34641016151377546
+        },
+        {
+          "line_no": 10,
+          "motion": 1,
+          "is_rapid": false,
+          "start": [
+            100.0,
+            10.0,
+            -2.0
+          ],
+          "end": [
+            100.0,
+            80.0,
+            -2.0
+          ],
+          "length": 70.0,
+          "feed": 800.0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.23664319132398465
+        },
+        {
+          "line_no": 11,
+          "motion": 1,
+          "is_rapid": false,
+          "start": [
+            100.0,
+            80.0,
+            -2.0
+          ],
+          "end": [
+            10.0,
+            80.0,
+            -2.0
+          ],
+          "length": 90.0,
+          "feed": 800.0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.34641016151377546
+        },
+        {
+          "line_no": 12,
+          "motion": 1,
+          "is_rapid": false,
+          "start": [
+            10.0,
+            80.0,
+            -2.0
+          ],
+          "end": [
+            10.0,
+            10.0,
+            -2.0
+          ],
+          "length": 70.0,
+          "feed": 800.0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.23664319132398465
+        },
+        {
+          "line_no": 13,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            10.0,
+            10.0,
+            -2.0
+          ],
+          "end": [
+            10.0,
+            10.0,
+            5.0
+          ],
+          "length": 7.0,
+          "feed": 0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.0966091783079296
+        },
+        {
+          "line_no": 14,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            10.0,
+            10.0,
+            5.0
+          ],
+          "end": [
+            50.0,
+            40.0,
+            5.0
+          ],
+          "length": 50.0,
+          "feed": 0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.2581988897471611
+        },
+        {
+          "line_no": 15,
+          "motion": 1,
+          "is_rapid": false,
+          "start": [
+            50.0,
+            40.0,
+            5.0
+          ],
+          "end": [
+            50.0,
+            40.0,
+            -2.0
+          ],
+          "length": 7.0,
+          "feed": 200.0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.0966091783079296
+        },
+        {
+          "line_no": 16,
+          "motion": 2,
+          "is_rapid": false,
+          "start": [
+            50.0,
+            40.0,
+            -2.0
+          ],
+          "end": [
+            80.0,
+            40.0,
+            -2.0
+          ],
+          "length": 47.12388980384689,
+          "feed": 500.0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.25066282746310004
+        },
+        {
+          "line_no": 17,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            80.0,
+            40.0,
+            -2.0
+          ],
+          "end": [
+            80.0,
+            40.0,
+            5.0
+          ],
+          "length": 7.0,
+          "feed": 0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.0966091783079296
+        },
+        {
+          "line_no": 18,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            80.0,
+            40.0,
+            5.0
+          ],
+          "end": [
+            50.0,
+            60.0,
+            5.0
+          ],
+          "length": 36.05551275463989,
+          "feed": 0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.21925787786573717
+        },
+        {
+          "line_no": 19,
+          "motion": 1,
+          "is_rapid": false,
+          "start": [
+            50.0,
+            60.0,
+            5.0
+          ],
+          "end": [
+            50.0,
+            60.0,
+            -2.0
+          ],
+          "length": 7.0,
+          "feed": 200.0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.0966091783079296
+        },
+        {
+          "line_no": 20,
+          "motion": 3,
+          "is_rapid": false,
+          "start": [
+            50.0,
+            60.0,
+            -2.0
+          ],
+          "end": [
+            20.0,
+            60.0,
+            -2.0
+          ],
+          "length": 47.12388980384689,
+          "feed": 500.0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.25066282746310004
+        },
+        {
+          "line_no": 21,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            20.0,
+            60.0,
+            -2.0
+          ],
+          "end": [
+            20.0,
+            60.0,
+            50.0
+          ],
+          "length": 52.0,
+          "feed": 0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.2633122354417533
+        }
+      ]
+    },
+    {
+      "file": "program2_travel.nc",
+      "time": {
+        "total": 1.698830198787789,
+        "rapid": 1.398830198787789,
+        "cut": 0.30000000000000004
+      },
+      "total_cut_length": 100.0,
+      "tools": [
+        2
+      ],
+      "issue_count": 3,
+      "segments": [
+        {
+          "line_no": 4,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "end": [
+            0.0,
+            0.0,
+            50.0
+          ],
+          "length": 50.0,
+          "feed": 0,
+          "spindle_speed": 0.0,
+          "time_sec": 0.2581988897471611
+        },
+        {
+          "line_no": 7,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            0.0,
+            0.0,
+            50.0
+          ],
+          "end": [
+            600.0,
+            0.0,
+            5.0
+          ],
+          "length": 601.6851336039474,
+          "feed": 0,
+          "spindle_speed": 2000.0,
+          "time_sec": 0.8956823347623102
+        },
+        {
+          "line_no": 8,
+          "motion": 1,
+          "is_rapid": false,
+          "start": [
+            600.0,
+            0.0,
+            5.0
+          ],
+          "end": [
+            600.0,
+            100.0,
+            5.0
+          ],
+          "length": 100.0,
+          "feed": 500.0,
+          "spindle_speed": 2000.0,
+          "time_sec": 0.30000000000000004
+        },
+        {
+          "line_no": 9,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            600.0,
+            100.0,
+            5.0
+          ],
+          "end": [
+            600.0,
+            100.0,
+            50.0
+          ],
+          "length": 45.0,
+          "feed": 0,
+          "spindle_speed": 2000.0,
+          "time_sec": 0.2449489742783178
+        }
+      ]
+    },
+    {
+      "file": "program3_arc.nc",
+      "time": {
+        "total": 1.1341152465511373,
+        "rapid": 0.804432372368442,
+        "cut": 0.3296828741826954
+      },
+      "total_cut_length": 78.53981633974483,
+      "tools": [
+        3
+      ],
+      "issue_count": 1,
+      "segments": [
+        {
+          "line_no": 4,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "end": [
+            0.0,
+            0.0,
+            50.0
+          ],
+          "length": 50.0,
+          "feed": 0,
+          "spindle_speed": 0.0,
+          "time_sec": 0.2581988897471611
+        },
+        {
+          "line_no": 7,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            0.0,
+            0.0,
+            50.0
+          ],
+          "end": [
+            0.0,
+            30.0,
+            -2.0
+          ],
+          "length": 60.03332407921454,
+          "feed": 0,
+          "spindle_speed": 2500.0,
+          "time_sec": 0.28292124717952766
+        },
+        {
+          "line_no": 8,
+          "motion": 2,
+          "is_rapid": false,
+          "start": [
+            0.0,
+            30.0,
+            -2.0
+          ],
+          "end": [
+            50.0,
+            30.0,
+            -2.0
+          ],
+          "length": 78.53981633974483,
+          "feed": 400.0,
+          "spindle_speed": 2500.0,
+          "time_sec": 0.3296828741826954
+        },
+        {
+          "line_no": 9,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            50.0,
+            30.0,
+            -2.0
+          ],
+          "end": [
+            50.0,
+            30.0,
+            50.0
+          ],
+          "length": 52.0,
+          "feed": 0,
+          "spindle_speed": 2500.0,
+          "time_sec": 0.2633122354417533
+        }
+      ]
+    },
+    {
+      "file": "program4_modal.nc",
+      "time": {
+        "total": 1.8863442499191205,
+        "rapid": 0.5215111251889144,
+        "cut": 1.3648331247302061
+      },
+      "total_cut_length": 349.5758319049562,
+      "tools": [
+        1
+      ],
+      "issue_count": 0,
+      "segments": [
+        {
+          "line_no": 4,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "end": [
+            0.0,
+            0.0,
+            50.0
+          ],
+          "length": 50.0,
+          "feed": 0,
+          "spindle_speed": 0.0,
+          "time_sec": 0.2581988897471611
+        },
+        {
+          "line_no": 7,
+          "motion": 1,
+          "is_rapid": false,
+          "start": [
+            0.0,
+            0.0,
+            50.0
+          ],
+          "end": [
+            50.0,
+            50.0,
+            -2.0
+          ],
+          "length": 87.77243302996676,
+          "feed": 600.0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.3420963471109014
+        },
+        {
+          "line_no": 8,
+          "motion": 1,
+          "is_rapid": false,
+          "start": [
+            50.0,
+            50.0,
+            -2.0
+          ],
+          "end": [
+            100.0,
+            50.0,
+            -2.0
+          ],
+          "length": 50.0,
+          "feed": 600.0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.2581988897471611
+        },
+        {
+          "line_no": 9,
+          "motion": 1,
+          "is_rapid": false,
+          "start": [
+            100.0,
+            50.0,
+            -2.0
+          ],
+          "end": [
+            100.0,
+            100.0,
+            -2.0
+          ],
+          "length": 50.0,
+          "feed": 600.0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.2
+        },
+        {
+          "line_no": 11,
+          "motion": 1,
+          "is_rapid": false,
+          "start": [
+            100.0,
+            100.0,
+            -2.0
+          ],
+          "end": [
+            150.0,
+            100.0,
+            -2.0
+          ],
+          "length": 50.0,
+          "feed": 600.0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.2581988897471611
+        },
+        {
+          "line_no": 13,
+          "motion": 1,
+          "is_rapid": false,
+          "start": [
+            150.0,
+            100.0,
+            -2.0
+          ],
+          "end": [
+            200.0,
+            200.0,
+            -2.0
+          ],
+          "length": 111.80339887498948,
+          "feed": 600.0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.30633899812498244
+        },
+        {
+          "line_no": 14,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            200.0,
+            200.0,
+            -2.0
+          ],
+          "end": [
+            200.0,
+            200.0,
+            50.0
+          ],
+          "length": 52.0,
+          "feed": 0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.2633122354417533
+        }
+      ]
+    },
+    {
+      "file": "program5_spindle.nc",
+      "time": {
+        "total": 1.2153156470829343,
+        "rapid": 0.7722963072612291,
+        "cut": 0.44301933982170505
+      },
+      "total_cut_length": 97.0,
+      "tools": [
+        4
+      ],
+      "issue_count": 1,
+      "segments": [
+        {
+          "line_no": 4,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "end": [
+            0.0,
+            0.0,
+            50.0
+          ],
+          "length": 50.0,
+          "feed": 0,
+          "spindle_speed": 0.0,
+          "time_sec": 0.2581988897471611
+        },
+        {
+          "line_no": 7,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            0.0,
+            0.0,
+            50.0
+          ],
+          "end": [
+            10.0,
+            10.0,
+            5.0
+          ],
+          "length": 47.16990566028302,
+          "feed": 0,
+          "spindle_speed": 15000.0,
+          "time_sec": 0.2507851820723147
+        },
+        {
+          "line_no": 8,
+          "motion": 1,
+          "is_rapid": false,
+          "start": [
+            10.0,
+            10.0,
+            5.0
+          ],
+          "end": [
+            10.0,
+            10.0,
+            -2.0
+          ],
+          "length": 7.0,
+          "feed": 300.0,
+          "spindle_speed": 15000.0,
+          "time_sec": 0.0966091783079296
+        },
+        {
+          "line_no": 9,
+          "motion": 1,
+          "is_rapid": false,
+          "start": [
+            10.0,
+            10.0,
+            -2.0
+          ],
+          "end": [
+            100.0,
+            10.0,
+            -2.0
+          ],
+          "length": 90.0,
+          "feed": 600.0,
+          "spindle_speed": 15000.0,
+          "time_sec": 0.34641016151377546
+        },
+        {
+          "line_no": 10,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            100.0,
+            10.0,
+            -2.0
+          ],
+          "end": [
+            100.0,
+            10.0,
+            50.0
+          ],
+          "length": 52.0,
+          "feed": 0,
+          "spindle_speed": 15000.0,
+          "time_sec": 0.2633122354417533
+        }
+      ]
+    },
+    {
+      "file": "program6_no_unit.nc",
+      "time": {
+        "total": 0.8742755410971647,
+        "rapid": 0.5215111251889144,
+        "cut": 0.35276441590825025
+      },
+      "total_cut_length": 87.77243302996676,
+      "tools": [
+        5
+      ],
+      "issue_count": 1,
+      "segments": [
+        {
+          "line_no": 4,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "end": [
+            0.0,
+            0.0,
+            50.0
+          ],
+          "length": 50.0,
+          "feed": 0,
+          "spindle_speed": 0.0,
+          "time_sec": 0.2581988897471611
+        },
+        {
+          "line_no": 7,
+          "motion": 1,
+          "is_rapid": false,
+          "start": [
+            0.0,
+            0.0,
+            50.0
+          ],
+          "end": [
+            50.0,
+            50.0,
+            -2.0
+          ],
+          "length": 87.77243302996676,
+          "feed": 400.0,
+          "spindle_speed": 2000.0,
+          "time_sec": 0.35276441590825025
+        },
+        {
+          "line_no": 8,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            50.0,
+            50.0,
+            -2.0
+          ],
+          "end": [
+            50.0,
+            50.0,
+            50.0
+          ],
+          "length": 52.0,
+          "feed": 0,
+          "spindle_speed": 2000.0,
+          "time_sec": 0.2633122354417533
+        }
+      ]
+    },
+    {
+      "file": "program7_collision.nc",
+      "time": {
+        "total": 1.4125977210660767,
+        "rapid": 0.9515221805127454,
+        "cut": 0.46107554055333133
+      },
+      "total_cut_length": 99.58236433584459,
+      "tools": [
+        1,
+        2
+      ],
+      "issue_count": 1,
+      "segments": [
+        {
+          "line_no": 4,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "end": [
+            0.0,
+            0.0,
+            50.0
+          ],
+          "length": 50.0,
+          "feed": 0,
+          "spindle_speed": 0.0,
+          "time_sec": 0.2581988897471611
+        },
+        {
+          "line_no": 7,
+          "motion": 1,
+          "is_rapid": false,
+          "start": [
+            0.0,
+            0.0,
+            50.0
+          ],
+          "end": [
+            50.0,
+            50.0,
+            -5.0
+          ],
+          "length": 89.58236433584459,
+          "feed": 600.0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.3456054867154062
+        },
+        {
+          "line_no": 8,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            50.0,
+            50.0,
+            -5.0
+          ],
+          "end": [
+            50.0,
+            50.0,
+            5.0
+          ],
+          "length": 10.0,
+          "feed": 0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.11547005383792515
+        },
+        {
+          "line_no": 10,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            50.0,
+            50.0,
+            5.0
+          ],
+          "end": [
+            100.0,
+            100.0,
+            5.0
+          ],
+          "length": 70.71067811865476,
+          "feed": 0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.3070519567731272
+        },
+        {
+          "line_no": 11,
+          "motion": 1,
+          "is_rapid": false,
+          "start": [
+            100.0,
+            100.0,
+            5.0
+          ],
+          "end": [
+            100.0,
+            100.0,
+            -5.0
+          ],
+          "length": 10.0,
+          "feed": 400.0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.11547005383792515
+        },
+        {
+          "line_no": 12,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            100.0,
+            100.0,
+            -5.0
+          ],
+          "end": [
+            100.0,
+            100.0,
+            50.0
+          ],
+          "length": 55.0,
+          "feed": 0,
+          "spindle_speed": 3000.0,
+          "time_sec": 0.270801280154532
+        }
+      ]
+    },
+    {
+      "file": "program8_arc_r.nc",
+      "time": {
+        "total": 1.17338515472101,
+        "rapid": 0.804432372368442,
+        "cut": 0.3689527823525678
+      },
+      "total_cut_length": 94.24777960769379,
+      "tools": [
+        6
+      ],
+      "issue_count": 0,
+      "segments": [
+        {
+          "line_no": 4,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "end": [
+            0.0,
+            0.0,
+            50.0
+          ],
+          "length": 50.0,
+          "feed": 0,
+          "spindle_speed": 0.0,
+          "time_sec": 0.2581988897471611
+        },
+        {
+          "line_no": 7,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            0.0,
+            0.0,
+            50.0
+          ],
+          "end": [
+            0.0,
+            30.0,
+            -2.0
+          ],
+          "length": 60.03332407921454,
+          "feed": 0,
+          "spindle_speed": 2000.0,
+          "time_sec": 0.28292124717952766
+        },
+        {
+          "line_no": 8,
+          "motion": 2,
+          "is_rapid": false,
+          "start": [
+            0.0,
+            30.0,
+            -2.0
+          ],
+          "end": [
+            60.0,
+            30.0,
+            -2.0
+          ],
+          "length": 94.24777960769379,
+          "feed": 400.0,
+          "spindle_speed": 2000.0,
+          "time_sec": 0.3689527823525678
+        },
+        {
+          "line_no": 9,
+          "motion": 0,
+          "is_rapid": true,
+          "start": [
+            60.0,
+            30.0,
+            -2.0
+          ],
+          "end": [
+            60.0,
+            30.0,
+            50.0
+          ],
+          "length": 52.0,
+          "feed": 0,
+          "spindle_speed": 2000.0,
+          "time_sec": 0.2633122354417533
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "T1": {
+      "total_cut_length": 874.4059758484947,
+      "total_cut_time": 3.667698506971121,
+      "cumulative_wear": 0.3503939692183161,
+      "remaining_life": 0.0,
+      "avg_speed": 3000.0,
+      "avg_feed": 560.0
+    },
+    "T2": {
+      "total_cut_length": 110.0,
+      "total_cut_time": 0.4154700538379252,
+      "cumulative_wear": 0.032556408491208555,
+      "remaining_life": 0.8914786383626382,
+      "avg_speed": 2500.0,
+      "avg_feed": 450.0
+    },
+    "T3": {
+      "total_cut_length": 78.53981633974483,
+      "total_cut_time": 0.3296828741826954,
+      "cumulative_wear": 0.020912566991897998,
+      "remaining_life": 0.93029144336034,
+      "avg_speed": 2500.0,
+      "avg_feed": 400.0
+    },
+    "T4": {
+      "total_cut_length": 97.0,
+      "total_cut_time": 0.44301933982170505,
+      "cumulative_wear": 0.05318638002727511,
+      "remaining_life": 0.8227120665757497,
+      "avg_speed": 15000.0,
+      "avg_feed": 450.0
+    },
+    "T5": {
+      "total_cut_length": 87.77243302996676,
+      "total_cut_time": 0.35276441590825025,
+      "cumulative_wear": 0.022102840903650993,
+      "remaining_life": 0.9263238636544967,
+      "avg_speed": 2000.0,
+      "avg_feed": 400.0
+    },
+    "T6": {
+      "total_cut_length": 94.24777960769379,
+      "total_cut_time": 0.3689527823525678,
+      "cumulative_wear": 0.023733461706365176,
+      "remaining_life": 0.9208884609787827,
+      "avg_speed": 2000.0,
+      "avg_feed": 400.0
+    }
+  },
+  "issues": [
+    {
+      "file": "program2_travel.nc",
+      "line_no": 7,
+      "severity": "error",
+      "category": "travel_exceeded",
+      "message": "X=600.00 超出机床行程 [-500, 500]"
+    },
+    {
+      "file": "program2_travel.nc",
+      "line_no": 8,
+      "severity": "error",
+      "category": "travel_exceeded",
+      "message": "X=600.00 超出机床行程 [-500, 500]"
+    },
+    {
+      "file": "program2_travel.nc",
+      "line_no": 9,
+      "severity": "error",
+      "category": "travel_exceeded",
+      "message": "X=600.00 超出机床行程 [-500, 500]"
+    },
+    {
+      "file": "program3_arc.nc",
+      "line_no": 8,
+      "severity": "error",
+      "category": "arc_inconsistent",
+      "message": "圆弧端点不在圆弧上: 起点半径偏差=15.0000 终点半径偏差=15.0000 (容差=0.05)"
+    },
+    {
+      "file": "program5_spindle.nc",
+      "line_no": 7,
+      "severity": "warning",
+      "category": "spindle_exceeded",
+      "message": "主轴转速 15000 超过上限 12000"
+    },
+    {
+      "file": "program6_no_unit.nc",
+      "line_no": 7,
+      "severity": "error",
+      "category": "modal_state",
+      "message": "未设定单位制(G20/G21)就开始切削运动"
+    },
+    {
+      "file": "program7_collision.nc",
+      "line_no": 10,
+      "severity": "error",
+      "category": "collision_risk",
+      "message": "换刀后未抬至安全高度(Z>50.0)即横移，起点Z=5.0 终点Z=5.0"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "1": {
+    "total_cut_length": 874.4059758484947,
+    "total_cut_time": 3.667698506971121,
+    "cumulative_wear": 0.3503939692183161,
+    "max_speed": 3000.0,
+    "max_feed": 800.0,
+    "cut_count": 15,
+    "_speed_sum": 45000.0,
+    "_feed_sum": 8400.0
+  },
+  "2": {
+    "total_cut_length": 110.0,
+    "total_cut_time": 0.4154700538379252,
+    "cumulative_wear": 0.032556408491208555,
+    "max_speed": 3000.0,
+    "max_feed": 500.0,
+    "cut_count": 2,
+    "_speed_sum": 5000.0,
+    "_feed_sum": 900.0
+  },
+  "3": {
+    "total_cut_length": 78.53981633974483,
+    "total_cut_time": 0.3296828741826954,
+    "cumulative_wear": 0.020912566991897998,
+    "max_speed": 2500.0,
+    "max_feed": 400.0,
+    "cut_count": 1,
+    "_speed_sum": 2500.0,
+    "_feed_sum": 400.0
+  },
+  "4": {
+    "total_cut_length": 97.0,
+    "total_cut_time": 0.44301933982170505,
+    "cumulative_wear": 0.05318638002727511,
+    "max_speed": 15000.0,
+    "max_feed": 600.0,
+    "cut_count": 2,
+    "_speed_sum": 30000.0,
+    "_feed_sum": 900.0
+  },
+  "5": {
+    "total_cut_length": 87.77243302996676,
+    "total_cut_time": 0.35276441590825025,
+    "cumulative_wear": 0.022102840903650993,
+    "max_speed": 2000.0,
+    "max_feed": 400.0,
+    "cut_count": 1,
+    "_speed_sum": 2000.0,
+    "_feed_sum": 400.0
+  },
+  "6": {
+    "total_cut_length": 94.24777960769379,
+    "total_cut_time": 0.3689527823525678,
+    "cumulative_wear": 0.023733461706365176,
+    "max_speed": 2000.0,
+    "max_feed": 400.0,
+    "cut_count": 1,
+    "_speed_sum": 2000.0,
+    "_feed_sum": 400.0
+  }
+}

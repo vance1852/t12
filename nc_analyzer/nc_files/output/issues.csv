@@ -1,0 +1,2 @@
+﻿文件,行号,严重度,类别,描述
+program6_no_unit.nc,7,error,modal_state,未设定单位制(G20/G21)就开始切削运动

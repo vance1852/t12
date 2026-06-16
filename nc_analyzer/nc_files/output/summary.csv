@@ -1,0 +1,9 @@
+﻿文件,总工时(s),快移工时(s),切削工时(s),切削路程(mm),刀具,问题数
+program1_normal.nc,,,,,,0
+program2_travel.nc,,,,,,0
+program3_arc.nc,,,,,,0
+program4_modal.nc,,,,,,0
+program5_spindle.nc,,,,,,0
+program6_no_unit.nc,,,,,,1
+program7_collision.nc,,,,,,0
+program8_arc_r.nc,,,,,,0
